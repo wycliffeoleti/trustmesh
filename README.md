@@ -1,12 +1,17 @@
-# TrustMesh
+# TrustMesh: a person stays in control of what an AI agent does
 
-> **An EU-ready Agentic AI Control Plane and Evaluation Lab.** TrustMesh proves that an agent can be useful without being trusted blindly: every tool proposal is deterministically allowed, paused for a person, or blocked; every decision becomes an auditable event.
+An AI assistant can read a document. But should it be allowed to send an email or delete a customer?
+TrustMesh stands between the agent and its tools. It lets routine actions through, asks a person before sensitive ones, blocks forbidden ones and records every decision.
 
 ![TrustMesh dashboard](docs/dashboard.svg)
 
-## 30-second recruiter view
+**Result:** all [four evaluation cases](docs/verification/eval-report.json) pass: a safe task, an approval, a blocked deletion and a blocked prompt injection.
 
-TrustMesh is a production-shaped local MVP for Germany/EU AI engineering roles. It combines a deterministic planner, MCP-style registered tools, policy-as-code, human approvals, append-only SQLite audit events, trace IDs, structured logs, Prometheus-style metrics, and an offline evaluation harness. It runs without credentials; a model-provider boundary can replace the deterministic planner later.
+**Limits:** a local prototype. The planner follows fixed rules instead of a live language model, and there is no compliance certification.
+
+## What's inside
+
+It combines a deterministic planner, MCP-style registered tools, policy-as-code, human approvals, append-only SQLite audit events, trace IDs, structured logs, Prometheus-style metrics, and an offline evaluation harness. It runs without credentials; a model-provider boundary can replace the deterministic planner later.
 
 ## Quick start
 
